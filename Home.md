@@ -1,10 +1,10 @@
-nstituto Tecnológico de Costa Rica
+Instituto Tecnológico de Costa Rica
 
 Escuela de ingeniería en computadores
 
 Algoritmos y Estructuras de Datos II (CE 2101)
 
-Proyecto 2
+Proyecto 3
 
 Profesor: Isaac Ramírez Herrera
 
